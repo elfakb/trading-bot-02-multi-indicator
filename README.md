@@ -18,20 +18,6 @@ Bu projede RSI, SMA, MACD ve Bollinger Bands indikatörlerini karşılaştıp ha
 | Bollinger | Fiyat < Alt Band BUY, Fiyat > Üst Band SELL |
 
 
-
-## Proje yapısı
-
-trading-bot-02-multi-indicator/
-├── src/
-│   ├── data.py          ← veri çekme
-│   ├── indicators.py    ← RSI, SMA, MACD, Bollinger hesaplama
-│   ├── signals.py       ← al/sat sinyalleri
-│   └── simulation.py    ← gerçek bütçe simülasyonu
-├── app/
-│   └── app.py           ← Streamlit dashboard
-├── requirements.txt
-└── README.md
-
 ## Nasıl Çalıştırılır?
 
 ```bash
@@ -40,6 +26,11 @@ streamlit run app/app.py
 ```
 
 ## Demo
+
+
+https://github.com/user-attachments/assets/4cb026d1-e501-4fc2-b279-96ce68d30590
+
+
 
 ### Açılış Sayfası
 ![Açılış](screenshots/acilis_sayfasi.png)
